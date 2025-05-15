@@ -1,4 +1,3 @@
-# Teh Basics
 These are the basics for using 8.css. First you are gonna learn how to link 8.css to your webpage. You can link it like this:  
 
 `<link rel="stylesheet" href="http://antonfdiaz.github.io/8.css/style.css">`  
