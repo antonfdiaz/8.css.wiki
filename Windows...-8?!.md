@@ -24,8 +24,9 @@ Then, inside of the window class, you can create the titlebar and the content, l
   </div>
   <div class="content">
       <h1>Window Content</h1>
+      <p>This is where you write the content.</p>
   </div>
 </div>
 ```
 
-More info will be coming soon!
+You can move the window by dragging it from the taskbar.
